@@ -1,5 +1,5 @@
-mode,keywords,reference_ids,candidate_type,subreddit,title,source_url,rules_url,locked,reported_relevance,reported_risk,decision,reviewer,review_notes
-synthetic,"[""late freelance invoices""]",[],thread,example,How do you track overdue client invoices?,https://www.reddit.com/r/example/comments/example1/,https://www.reddit.com/r/example/about/rules/,False,,,needs review,,
-synthetic,"[""late freelance invoices""]",[],thread,example,What do you include in a payment reminder?,https://www.reddit.com/r/example/comments/example2/,https://www.reddit.com/r/example/about/rules/,True,,,needs review,,
-synthetic,"[""late freelance invoices""]",[],community,exampleBookkeeping,,https://www.reddit.com/r/exampleBookkeeping/,https://www.reddit.com/r/exampleBookkeeping/about/rules/,,80,medium,needs review,,
-synthetic,"[""late freelance invoices""]",[],community,exampleMakers,,https://www.reddit.com/r/exampleMakers/,https://www.reddit.com/r/exampleMakers/about/rules/,,63,,needs review,,
+"mode","keywords","reference_ids","candidate_type","subreddit","title","source_url","rules_url","locked","reported_relevance","reported_risk","decision","reviewer","review_notes"
+"synthetic","[""late freelance invoices""]","[]","thread","example","How do you track overdue client invoices?","https://www.reddit.com/r/example/comments/example1/","https://www.reddit.com/r/example/about/rules/","False","","","needs review","",""
+"synthetic","[""late freelance invoices""]","[]","thread","example","What do you include in a payment reminder?","https://www.reddit.com/r/example/comments/example2/","https://www.reddit.com/r/example/about/rules/","True","","","needs review","",""
+"synthetic","[""late freelance invoices""]","[]","community","exampleBookkeeping","","https://www.reddit.com/r/exampleBookkeeping/","https://www.reddit.com/r/exampleBookkeeping/about/rules/","","80","medium","needs review","",""
+"synthetic","[""late freelance invoices""]","[]","community","exampleMakers","","https://www.reddit.com/r/exampleMakers/","https://www.reddit.com/r/exampleMakers/about/rules/","","63","","needs review","",""

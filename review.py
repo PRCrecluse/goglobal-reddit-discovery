@@ -86,7 +86,7 @@ def main():
         ]
         rows = worksheet(reports)
         with args.output.open("x", encoding="utf-8", newline="") as stream:
-            writer = csv.writer(stream, lineterminator="\n")
+            writer = csv.writer(stream, lineterminator="\n", quoting=csv.QUOTE_ALL)
             writer.writerow(COLUMNS)
             writer.writerows([spreadsheet_cell(row.get(column)) for column in COLUMNS] for row in rows)
         print(f"Wrote {len(rows)} review candidates to {args.output}")
