@@ -1,0 +1,16 @@
+{
+  "posts": {
+    "success": true,
+    "data": {"posts": [
+      {"title": "How do you track overdue client invoices?", "subreddit": "example", "permalink": "/r/example/comments/example1", "locked": false},
+      {"title": "What do you include in a payment reminder?", "subreddit": "example", "permalink": "/r/example/comments/example2", "locked": true}
+    ]}
+  },
+  "subreddits": {
+    "success": true,
+    "data": {"subreddits": [
+      {"name": "exampleBookkeeping", "relevanceScore": 80, "promotionRisk": "medium"},
+      {"name": "exampleMakers", "relevanceScore": 63, "promotionRisk": null}
+    ]}
+  }
+}
